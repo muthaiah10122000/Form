@@ -1,0 +1,93 @@
+body {
+    background: rgb(34,193,195);
+    background: linear-gradient(0deg, rgba(34,193,195) 0%, rgba(121,32,153,1) 86%);
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+#form {
+
+    width: 400px;
+    margin: 20vh auto o auto;
+    background-color: whitesmoke;
+    border-radius: 5px;
+    padding: 40px;
+    position: absolute;
+    left: 30%;
+    top: 30%;
+}
+
+h1 {
+
+    color: purple;
+    text-align: center;
+}
+
+#form button {
+
+    border: none;
+    color: white;
+    background: purple;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 20px 0px;
+    cursor: pointer;
+    font-size: 20px;
+    width: 100%;
+}
+
+#form button:hover {
+
+    box-shadow:  10px 5px lightblue
+}
+
+.input-group {
+
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.input-group input {
+
+    border-radius: 10px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    padding: 10px;
+    border: none;
+    border-bottom:1px solid black ;
+}
+
+.input-group input:focus {
+
+    outline: none;
+}
+
+.input-group .error {
+
+    margin-top: 5px;
+    padding: 0px;
+    color: red;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.input-group input {
+    margin-top: 5px;
+}
+
+.input-group.success input {
+
+    border-color: green;
+}
+
+.input-group.error input {
+
+    border-color: red;
+}
+
+.input-group label {
+
+    color: black;
+}
